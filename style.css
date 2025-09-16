@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: rgb(91, 147, 207);
+}
+
+#board{
+    height: 540px;
+    width: 630px;
+    background-color: rgb(44, 44, 78);
+    border: 10px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tile{
+    height: 70px;
+    width: 70px;
+    margin: 5px;
+    background-color: rgb(129, 120, 120);
+    border-radius: 50%;
+    border: 5px solid rgb(0, 0, 0);
+}
+
+.red-piece{
+    background-color: red;
+}
+
+.blue-piece{
+    background-color: rgb(70, 84, 210);
+}
